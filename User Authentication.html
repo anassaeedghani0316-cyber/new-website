@@ -1,0 +1,1843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join PAKEEZA FROZEN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--Favicon-->
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj48cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IiMwMDY5QUEiIHJ4PSI4Ii8+PHRleHQgeD0iMTYiIHk9IjIyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSI+UDwvdGV4dD48L3N2Zz4=" type="image/svg+xml">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0069aa',
+                        'primary-dark': '#004d7a',
+                        'primary-light': '#338ec9',
+                        accent: '#00bcd4',
+                        'accent-dark': '#0097a7',
+                        success: '#4caf50',
+                        warning: '#ff9800',
+                        error: '#f44336',
+                        info: '#2196f3',
+                        'frozen-blue': '#0069aa',
+                        'ice-blue': '#87ceeb',
+                        'frost-white': '#f0f8ff',
+                        'deep-freeze': '#003d5c',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'slide-down': 'slideDown 0.6s ease-out',
+                        'slide-left': 'slideLeft 0.6s ease-out',
+                        'slide-right': 'slideRight 0.6s ease-out',
+                        'scale-in': 'scaleIn 0.5s ease-out',
+                        'float': 'float 3s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'shake': 'shake 0.5s ease-in-out',
+                        'snowfall': 'snowfall 10s linear infinite',
+                    },
+                    fontFamily: {
+                        'brand': ['Poppins', 'Inter', 'system-ui', 'sans-serif'],
+                        'display': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '88': '22rem',
+                    },
+                    boxShadow: {
+                        'frozen': '0 4px 20px rgba(0, 105, 170, 0.15)',
+                        'ice': '0 4px 20px rgba(135, 206, 235, 0.15)',
+                        'inner-lg': 'inset 0 2px 4px rgba(0, 0, 0, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            font-family: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        /* Frozen Theme Background */
+        .frozen-bg {
+            background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%);
+            position: relative;
+        }
+
+        .frozen-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                radial-gradient(circle at 20% 20%, rgba(0, 105, 170, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(0, 188, 212, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .dark .frozen-bg {
+            background: linear-gradient(135deg, #0f1419 0%, #1a2332 100%);
+        }
+
+        .dark .frozen-bg::before {
+            background-image:
+                radial-gradient(circle at 20% 20%, rgba(0, 105, 170, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(0, 188, 212, 0.1) 0%, transparent 50%);
+        }
+
+        /* Enhanced Keyframes */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow: 0 0 5px rgba(0, 105, 170, 0.3);
+            }
+
+            to {
+                box-shadow: 0 0 20px rgba(0, 105, 170, 0.6);
+            }
+        }
+
+        @keyframes shake {
+
+            0%,
+            100% {
+                transform: translateX(0);
+            }
+
+            10%,
+            30%,
+            50%,
+            70%,
+            90% {
+                transform: translateX(-3px);
+            }
+
+            20%,
+            40%,
+            60%,
+            80% {
+                transform: translateX(3px);
+            }
+        }
+
+        @keyframes snowfall {
+            0% {
+                transform: translateY(-100vh) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Clean Card Styles */
+        .frozen-card {
+            background: white;
+            border: 2px solid #e6f3ff;
+            border-radius: 16px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .frozen-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #0069aa, #00bcd4);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .frozen-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .frozen-card:hover {
+            border-color: #0069aa;
+            box-shadow: 0 8px 25px rgba(0, 105, 170, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .dark .frozen-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+
+        .dark .frozen-card:hover {
+            border-color: #0069aa;
+            box-shadow: 0 8px 25px rgba(0, 105, 170, 0.3);
+        }
+
+        /* Enhanced Form Inputs */
+        .frozen-input {
+            border: 2px solid #e6f3ff;
+            border-radius: 12px;
+            padding: 16px 20px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .frozen-input:focus {
+            outline: none;
+            border-color: #0069aa;
+            box-shadow: 0 0 0 3px rgba(0, 105, 170, 0.1);
+            background: #fefefe;
+        }
+
+        .dark .frozen-input {
+            background: #334155;
+            border-color: #475569;
+            color: white;
+        }
+
+        .dark .frozen-input:focus {
+            background: #3f4956;
+            border-color: #0069aa;
+            box-shadow: 0 0 0 3px rgba(0, 105, 170, 0.2);
+        }
+
+        /* Enhanced Buttons */
+        .frozen-btn-primary {
+            background: linear-gradient(135deg, #0069aa 0%, #004d7a 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 16px 24px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .frozen-btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .frozen-btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .frozen-btn-primary:hover {
+            background: linear-gradient(135deg, #004d7a 0%, #003d5c 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 105, 170, 0.4);
+        }
+
+        .frozen-btn-secondary {
+            background: white;
+            color: #0069aa;
+            border: 2px solid #0069aa;
+            border-radius: 12px;
+            padding: 14px 24px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .frozen-btn-secondary:hover {
+            background: #0069aa;
+            color: white;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 105, 170, 0.3);
+        }
+
+        .dark .frozen-btn-secondary {
+            background: #1e293b;
+            color: #0069aa;
+        }
+
+        .dark .frozen-btn-secondary:hover {
+            background: #0069aa;
+            color: white;
+        }
+
+        /* Logo Animation */
+        .logo-container {
+            position: relative;
+        }
+
+        .logo-container::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            width: 20px;
+            height: 20px;
+            background: #00bcd4;
+            border-radius: 50%;
+            opacity: 0.8;
+            animation: float 2s ease-in-out infinite;
+        }
+
+        /* Status Indicators */
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+        }
+
+        .status-success {
+            background: #4caf50;
+        }
+
+        .status-warning {
+            background: #ff9800;
+        }
+
+        .status-error {
+            background: #f44336;
+        }
+
+        .status-info {
+            background: #2196f3;
+        }
+
+        /* Notification Styles */
+        .notification {
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            border-left: 4px solid;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .notification.success {
+            border-left-color: #4caf50;
+        }
+
+        .notification.error {
+            border-left-color: #f44336;
+        }
+
+        .notification.warning {
+            border-left-color: #ff9800;
+        }
+
+        .notification.info {
+            border-left-color: #2196f3;
+        }
+
+        .dark .notification {
+            background: #1e293b;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Breadcrumb Enhancement */
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #64748b;
+            padding: 16px 0;
+        }
+
+        .breadcrumb-item {
+            padding: 4px 8px;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            color: inherit;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .breadcrumb-item:hover {
+            background: #f1f5f9;
+            color: #0069aa;
+        }
+
+        .breadcrumb-item:not(:last-child)::after {
+            content: '>';
+            margin-left: 8px;
+            opacity: 0.5;
+        }
+
+        .dark .breadcrumb-item:hover {
+            background: #334155;
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            height: 4px;
+            background: linear-gradient(90deg, #0069aa, #00bcd4);
+            border-radius: 2px;
+            transition: width 0.5s ease;
+        }
+
+        /* Enhanced Accessibility */
+        .focus-visible:focus {
+            outline: 2px solid #0069aa;
+            outline-offset: 2px;
+        }
+
+        /* Brand Typography */
+        .brand-text {
+            font-family: 'Poppins', 'Inter', sans-serif;
+            letter-spacing: 0.02em;
+        }
+
+        /* Frozen Elements */
+        .frozen-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #0069aa, #00bcd4, #0069aa, transparent);
+            margin: 24px 0;
+        }
+
+        /* Snowflake decorations */
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: #87ceeb;
+            user-select: none;
+            pointer-events: none;
+            animation: snowfall linear infinite;
+        }
+
+        /* Mobile Optimizations */
+        @media (max-width: 640px) {
+            .frozen-card {
+                margin: 8px;
+                border-radius: 12px;
+            }
+
+            .frozen-input {
+                padding: 14px 16px;
+            }
+
+            .frozen-btn-primary,
+            .frozen-btn-secondary {
+                padding: 14px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <!-- Progress Bar -->
+    <div id="progress-bar" class="fixed top-0 left-0 h-1 progress-bar z-50" style="width: 0%;"></div>
+
+    <!-- Notification Toast -->
+    <div id="toast-container" class="fixed top-4 right-4 z-50 space-y-2"></div>
+
+    <!-- Snowflakes -->
+    <div id="snowflakes" class="fixed inset-0 pointer-events-none z-10"></div>
+
+    <div id="app" class="min-h-screen">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen min-h-screen frozen-bg flex flex-col relative">
+            <!-- Header -->
+            <nav class="flex justify-between items-center p-6 relative z-10">
+                <a href="index.html" class="flex items-center space-x-4 hover:opacity-80 transition-opacity">
+                    <div class="w-16 h-16 frozen-card p-3 logo-container bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/30 dark:to-cyan-900/30">
+                        <i class="fas fa-snowflake text-3xl text-frozen-blue dark:text-ice-blue"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-2xl text-frozen-blue dark:text-ice-blue brand-text">PAKEEZA FROZEN</div>
+                        <div class="text-sm text-gray-600 dark:text-gray-400">Premium Quality Since 2015</div>
+                    </div>
+                </a>
+                <div class="frozen-card px-4 py-2">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300">
+                        <span class="status-dot status-success"></span>10,000+ Happy Customers
+                    </span>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <div class="flex-1 flex flex-col justify-center items-center px-6 relative z-10">
+                <!-- Hero Section -->
+                <div class="text-center mb-12 animate-scale-in">
+                    <div class="w-48 h-48 mx-auto mb-8 frozen-card p-6 relative bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/30 dark:to-cyan-900/30">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <i class="fas fa-snowflake text-7xl text-frozen-blue dark:text-ice-blue"></i>
+                        </div>
+                        <div
+                            class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center animate-float">
+                            <i class="fas fa-star text-white text-sm"></i>
+                        </div>
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 text-gray-900 dark:text-white brand-text">
+                        PAKEEZA FROZEN
+                    </h1>
+                    <div class="frozen-divider"></div>
+                    <p class="text-xl md:text-2xl text-gray-700 dark:text-gray-300 mb-4 font-medium">
+                        Fresh Frozen Foods, Delivered to Your Door
+                    </p>
+                    <p class="text-lg text-gray-600 dark:text-gray-400 max-w-md mx-auto leading-relaxed">
+                        Premium quality frozen foods with guaranteed freshness and taste for your family
+                    </p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="w-full max-w-sm space-y-4 animate-slide-up">
+                    <button onclick="showScreen('login-screen')" class="w-full frozen-btn-primary focus-visible:focus">
+                        <i class="fas fa-shopping-cart mr-3"></i>Start Shopping
+                    </button>
+                    <button onclick="showScreen('register-screen')"
+                        class="w-full frozen-btn-secondary focus-visible:focus">
+                        <i class="fas fa-user-plus mr-3"></i>Create Account
+                    </button>
+
+                </div>
+
+                <!-- Stats -->
+                <div class="mt-16 grid grid-cols-3 gap-8 text-center">
+                    <div class="animate-fade-in" style="animation-delay: 0.2s;">
+                        <div class="frozen-card p-6 mb-2">
+                            <div class="text-3xl font-bold text-frozen-blue dark:text-ice-blue">10K+</div>
+                        </div>
+                        <div class="text-sm text-gray-600 dark:text-gray-400 font-medium">Customers</div>
+                    </div>
+                    <div class="animate-fade-in" style="animation-delay: 0.4s;">
+                        <div class="frozen-card p-6 mb-2">
+                            <div class="text-3xl font-bold text-frozen-blue dark:text-ice-blue">500+</div>
+                        </div>
+                        <div class="text-sm text-gray-600 dark:text-gray-400 font-medium">Products</div>
+                    </div>
+                    <div class="animate-fade-in" style="animation-delay: 0.6s;">
+                        <div class="frozen-card p-6 mb-2">
+                            <div class="text-3xl font-bold text-frozen-blue dark:text-ice-blue">8+</div>
+                        </div>
+                        <div class="text-sm text-gray-600 dark:text-gray-400 font-medium">Years</div>
+                    </div>
+                </div>
+
+                <!-- Testimonial -->
+                <div class="mt-12 frozen-card p-6 max-w-md animate-fade-in" style="animation-delay: 0.8s;">
+                    <div class="flex items-center justify-center space-x-1 mb-3">
+                        <i class="fas fa-star text-accent"></i>
+                        <i class="fas fa-star text-accent"></i>
+                        <i class="fas fa-star text-accent"></i>
+                        <i class="fas fa-star text-accent"></i>
+                        <i class="fas fa-star text-accent"></i>
+                        <span class="ml-2 font-semibold text-gray-900 dark:text-white">4.8/5</span>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 text-center mb-2">
+                        "Best quality frozen foods with amazing taste and freshness!"
+                    </p>
+                    <p class="text-xs text-gray-500 dark:text-gray-500 text-center">
+                        - Fatima Ahmed, Regular Customer
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Screen -->
+        <div id="login-screen" class="screen hidden min-h-screen frozen-bg">
+            <!-- Breadcrumb -->
+            <div class="px-6 border-b border-gray-200 dark:border-gray-700">
+                <div class="breadcrumb">
+                    <a href="index.html" class="breadcrumb-item">
+                        <i class="fas fa-home mr-1"></i>Home
+                    </a>
+                    <span class="text-frozen-blue dark:text-ice-blue font-medium">Login</span>
+                </div>
+            </div>
+
+            <div class="px-6 py-8">
+                <button onclick="showScreen('welcome-screen')"
+                    class="mb-8 p-3 rounded-full text-gray-600 dark:text-gray-400 hover:text-frozen-blue hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-all duration-300 focus-visible:focus">
+                    <i class="fas fa-arrow-left text-xl"></i>
+                </button>
+
+                <div class="max-w-md mx-auto">
+                    <!-- Header -->
+                    <div class="text-center mb-10 animate-slide-down">
+                        <div class="w-24 h-24 mx-auto mb-6 frozen-card p-4 bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/30 dark:to-cyan-900/30">
+                            <i class="fas fa-snowflake text-4xl text-frozen-blue dark:text-ice-blue"></i>
+                        </div>
+                        <h2 class="text-4xl font-bold text-gray-900 dark:text-white mb-3">Welcome Back</h2>
+                        <p class="text-gray-600 dark:text-gray-400 text-lg">Continue your shopping journey</p>
+
+                        <!-- Progress Indicator -->
+                        <div class="mt-6 flex justify-center space-x-2">
+                            <div class="w-8 h-2 bg-frozen-blue rounded-full"></div>
+                            <div class="w-2 h-2 bg-gray-300 dark:bg-gray-600 rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <div class="frozen-card p-8 animate-fade-in" style="animation-delay: 0.2s;">
+                        <form id="login-form" class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                    <i class="fas fa-envelope mr-2 text-frozen-blue"></i>Email or Phone
+                                </label>
+                                <input type="text" id="login-identifier" class="frozen-input w-full"
+                                    placeholder="Enter your email or phone number" autocomplete="username">
+                                <span id="login-identifier-error"
+                                    class="text-error text-sm hidden flex items-center mt-2">
+                                    <i class="fas fa-exclamation-circle mr-1"></i>
+                                    <span></span>
+                                </span>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                    <i class="fas fa-lock mr-2 text-frozen-blue"></i>Password
+                                </label>
+                                <div class="relative">
+                                    <input type="password" id="login-password" class="frozen-input w-full pr-12"
+                                        placeholder="Enter your password" autocomplete="current-password">
+                                    <button type="button" onclick="togglePassword('login-password')"
+                                        class="absolute right-4 top-1/2 transform -translate-y-1/2 p-2 text-gray-500 dark:text-gray-400 hover:text-frozen-blue transition-colors focus-visible:focus rounded-lg">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <span id="login-password-error"
+                                    class="text-error text-sm hidden flex items-center mt-2">
+                                    <i class="fas fa-exclamation-circle mr-1"></i>
+                                    <span></span>
+                                </span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <label class="flex items-center cursor-pointer">
+                                    <input type="checkbox" id="remember-me"
+                                        class="rounded border-gray-300 text-frozen-blue focus:ring-frozen-blue mr-3">
+                                    <span class="text-sm text-gray-600 dark:text-gray-400">Remember me</span>
+                                </label>
+                                <button type="button" onclick="showScreen('forgot-password-screen')"
+                                    class="text-sm text-frozen-blue hover:text-primary-dark font-semibold focus-visible:focus rounded px-1 py-1">
+                                    Forgot Password?
+                                </button>
+                            </div>
+
+                            <button type="submit" id="login-btn"
+                                class="w-full frozen-btn-primary disabled:opacity-50 focus-visible:focus">
+                                <span id="login-btn-text">
+                                    <i class="fas fa-sign-in-alt mr-2"></i>Sign In
+                                </span>
+                                <i id="login-btn-spinner" class="fas fa-spinner fa-spin hidden ml-2"></i>
+                            </button>
+                        </form>
+
+                        <!-- Social Login -->
+                        <div class="mt-8">
+                            <div class="relative">
+                                <div class="absolute inset-0 flex items-center">
+                                    <div class="w-full border-t border-gray-300 dark:border-gray-600"></div>
+                                </div>
+                                <div class="relative flex justify-center text-sm">
+                                    <span class="px-4 bg-white dark:bg-slate-800 text-gray-500 font-medium">Or continue
+                                        with</span>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 grid grid-cols-3 gap-4">
+                                <button onclick="socialLogin('google')"
+                                    class="frozen-card p-4 hover:border-red-300 transition-all duration-300 focus-visible:focus">
+                                    <i class="fab fa-google text-red-500 text-2xl"></i>
+                                </button>
+                                <button onclick="socialLogin('facebook')"
+                                    class="frozen-card p-4 hover:border-blue-300 transition-all duration-300 focus-visible:focus">
+                                    <i class="fab fa-facebook text-blue-600 text-2xl"></i>
+                                </button>
+                                <button onclick="socialLogin('apple')"
+                                    class="frozen-card p-4 hover:border-gray-400 transition-all duration-300 focus-visible:focus">
+                                    <i class="fab fa-apple text-gray-900 dark:text-white text-2xl"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Footer -->
+                        <div class="mt-8 text-center">
+                            <p class="text-gray-600 dark:text-gray-400">
+                                New to PAKEEZA FROZEN?
+                                <button onclick="showScreen('register-screen')"
+                                    class="text-frozen-blue hover:text-primary-dark font-semibold ml-1 focus-visible:focus rounded px-1 py-1">
+                                    Create account
+                                </button>
+                            </p>
+
+                            <div class="mt-6 flex items-center justify-center space-x-2 text-sm text-gray-500">
+                                <span class="status-dot status-success"></span>
+                                <span>Secured with enterprise-grade encryption</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Registration Screen -->
+        <div id="register-screen" class="screen hidden min-h-screen frozen-bg">
+            <!-- Breadcrumb -->
+            <div class="px-6 border-b border-gray-200 dark:border-gray-700">
+                <div class="breadcrumb">
+                    <a href="index.html" class="breadcrumb-item">
+                        <i class="fas fa-home mr-1"></i>Home
+                    </a>
+                    <span class="text-frozen-blue dark:text-ice-blue font-medium">Register</span>
+                </div>
+            </div>
+
+            <div class="px-6 py-8">
+                <button onclick="showScreen('welcome-screen')"
+                    class="mb-8 p-3 rounded-full text-gray-600 dark:text-gray-400 hover:text-frozen-blue hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-all duration-300 focus-visible:focus">
+                    <i class="fas fa-arrow-left text-xl"></i>
+                </button>
+
+                <div class="max-w-md mx-auto">
+                    <!-- Header -->
+                    <div class="text-center mb-10 animate-slide-down">
+                        <div class="w-24 h-24 mx-auto mb-6 frozen-card p-4 bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/30 dark:to-cyan-900/30">
+                            <i class="fas fa-snowflake text-4xl text-frozen-blue dark:text-ice-blue"></i>
+                        </div>
+                        <h2 class="text-4xl font-bold text-gray-900 dark:text-white mb-3">Join PAKEEZA FROZEN</h2>
+                        <p class="text-gray-600 dark:text-gray-400 text-lg">Start your fresh food journey today</p>
+
+                        <!-- Progress Indicator -->
+                        <div class="mt-6 flex justify-center space-x-2">
+                            <div class="w-2 h-2 bg-gray-300 dark:bg-gray-600 rounded-full"></div>
+                            <div class="w-8 h-2 bg-frozen-blue rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <div class="frozen-card p-8 animate-fade-in" style="animation-delay: 0.2s;">
+                        <form id="register-form" class="space-y-6">
+                            <!-- Personal Information -->
+                            <div class="space-y-6">
+                                <div class="border-l-4 border-frozen-blue pl-4">
+                                    <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Personal Information
+                                    </h3>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Tell us about yourself</p>
+                                </div>
+
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                        <i class="fas fa-user mr-2 text-frozen-blue"></i>Full Name *
+                                    </label>
+                                    <input type="text" id="register-name" class="frozen-input w-full"
+                                        placeholder="Enter your full name" autocomplete="name">
+                                    <span id="register-name-error"
+                                        class="text-error text-sm hidden flex items-center mt-2">
+                                        <i class="fas fa-exclamation-circle mr-1"></i>
+                                        <span></span>
+                                    </span>
+                                </div>
+
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                        <i class="fas fa-envelope mr-2 text-frozen-blue"></i>Email Address *
+                                    </label>
+                                    <input type="email" id="register-email" class="frozen-input w-full"
+                                        placeholder="Enter your email address" autocomplete="email">
+                                    <span id="register-email-error"
+                                        class="text-error text-sm hidden flex items-center mt-2">
+                                        <i class="fas fa-exclamation-circle mr-1"></i>
+                                        <span></span>
+                                    </span>
+                                </div>
+
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                        <i class="fas fa-phone mr-2 text-frozen-blue"></i>Phone Number *
+                                    </label>
+                                    <input type="tel" id="register-phone" class="frozen-input w-full"
+                                        placeholder="Enter your phone number" autocomplete="tel">
+                                    <span id="register-phone-error"
+                                        class="text-error text-sm hidden flex items-center mt-2">
+                                        <i class="fas fa-exclamation-circle mr-1"></i>
+                                        <span></span>
+                                    </span>
+                                </div>
+
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                        <i class="fas fa-lock mr-2 text-frozen-blue"></i>Password *
+                                    </label>
+                                    <div class="relative">
+                                        <input type="password" id="register-password" class="frozen-input w-full pr-12"
+                                            placeholder="Create a strong password" autocomplete="new-password">
+                                        <button type="button" onclick="togglePassword('register-password')"
+                                            class="absolute right-4 top-1/2 transform -translate-y-1/2 p-2 text-gray-500 dark:text-gray-400 hover:text-frozen-blue transition-colors focus-visible:focus rounded-lg">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+
+                                    <!-- Password Requirements -->
+                                    <div
+                                        class="mt-3 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-xl border border-blue-200 dark:border-blue-800">
+                                        <p
+                                            class="text-xs text-gray-600 dark:text-gray-400 mb-3 font-medium flex items-center">
+                                            <i class="fas fa-shield-alt mr-2 text-frozen-blue"></i>Password Requirements
+                                        </p>
+                                        <div class="grid grid-cols-1 gap-2 text-xs">
+                                            <div id="pwd-length" class="flex items-center text-red-500">
+                                                <i class="fas fa-times mr-2 w-3"></i>At least 8 characters
+                                            </div>
+                                            <div id="pwd-uppercase" class="flex items-center text-red-500">
+                                                <i class="fas fa-times mr-2 w-3"></i>One uppercase letter
+                                            </div>
+                                            <div id="pwd-lowercase" class="flex items-center text-red-500">
+                                                <i class="fas fa-times mr-2 w-3"></i>One lowercase letter
+                                            </div>
+                                            <div id="pwd-number" class="flex items-center text-red-500">
+                                                <i class="fas fa-times mr-2 w-3"></i>One number
+                                            </div>
+                                            <div id="pwd-special" class="flex items-center text-red-500">
+                                                <i class="fas fa-times mr-2 w-3"></i>One special character
+                                            </div>
+                                        </div>
+                                        <!-- Password Strength -->
+                                        <div class="mt-3">
+                                            <div class="flex justify-between text-xs mb-1">
+                                                <span class="text-gray-600 dark:text-gray-400">Strength:</span>
+                                                <span id="password-strength-text" class="font-medium">Weak</span>
+                                            </div>
+                                            <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                                                <div id="password-strength-bar"
+                                                    class="bg-red-500 h-2 rounded-full transition-all duration-300"
+                                                    style="width: 0%"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span id="register-password-error"
+                                        class="text-error text-sm hidden flex items-center mt-2">
+                                        <i class="fas fa-exclamation-circle mr-1"></i>
+                                        <span></span>
+                                    </span>
+                                </div>
+
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                        <i class="fas fa-lock mr-2 text-frozen-blue"></i>Confirm Password *
+                                    </label>
+                                    <div class="relative">
+                                        <input type="password" id="register-confirm-password"
+                                            class="frozen-input w-full pr-12" placeholder="Confirm your password"
+                                            autocomplete="new-password">
+                                        <button type="button" onclick="togglePassword('register-confirm-password')"
+                                            class="absolute right-4 top-1/2 transform -translate-y-1/2 p-2 text-gray-500 dark:text-gray-400 hover:text-frozen-blue transition-colors focus-visible:focus rounded-lg">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                    <span id="register-confirm-password-error"
+                                        class="text-error text-sm hidden flex items-center mt-2">
+                                        <i class="fas fa-exclamation-circle mr-1"></i>
+                                        <span></span>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Optional Info -->
+                            <div class="border-t-2 border-gray-200 dark:border-gray-700 pt-6">
+                                <div class="border-l-4 border-accent pl-4 mb-6">
+                                    <h3 class="font-semibold text-gray-900 dark:text-white mb-1">
+                                        <i class="fas fa-info-circle mr-2 text-accent"></i>Optional Information
+                                    </h3>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Help us serve you better</p>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                                            <i class="fas fa-calendar mr-1 text-accent"></i>Date of Birth
+                                        </label>
+                                        <input type="date" id="register-dob" class="frozen-input w-full text-sm">
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                                            <i class="fas fa-map-marker-alt mr-1 text-accent"></i>City
+                                        </label>
+                                        <select id="register-city" class="frozen-input w-full text-sm">
+                                            <option value="">Select City</option>
+                                            <option value="karachi">Karachi</option>
+                                            <option value="lahore">Lahore</option>
+                                            <option value="islamabad">Islamabad</option>
+                                            <option value="faisalabad">Faisalabad</option>
+                                            <option value="rawalpindi">Rawalpindi</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Terms -->
+                            <div class="space-y-4">
+                                <div
+                                    class="flex items-start space-x-3 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-xl border border-blue-200 dark:border-blue-800">
+                                    <input type="checkbox" id="register-terms"
+                                        class="mt-1 rounded border-gray-300 text-frozen-blue focus:ring-frozen-blue">
+                                    <label for="register-terms"
+                                        class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                                        I agree to the <button type="button" onclick="showTerms()"
+                                            class="text-frozen-blue hover:text-primary-dark underline font-medium focus-visible:focus rounded px-1">Terms
+                                            and Conditions</button>
+                                        and <button type="button" onclick="showPrivacy()"
+                                            class="text-frozen-blue hover:text-primary-dark underline font-medium focus-visible:focus rounded px-1">Privacy
+                                            Policy</button>
+                                        <div class="mt-2 text-xs text-gray-500">
+                                            <span class="status-dot status-success"></span>Your data is protected with
+                                            bank-level security
+                                        </div>
+                                    </label>
+                                </div>
+                                <span id="register-terms-error" class="text-error text-sm hidden flex items-center">
+                                    <i class="fas fa-exclamation-circle mr-1"></i>
+                                    <span></span>
+                                </span>
+                            </div>
+
+                            <button type="submit" id="register-btn"
+                                class="w-full frozen-btn-primary disabled:opacity-50 focus-visible:focus">
+                                <span id="register-btn-text">
+                                    <i class="fas fa-user-plus mr-2"></i>Create My Account
+                                </span>
+                                <i id="register-btn-spinner" class="fas fa-spinner fa-spin hidden ml-2"></i>
+                            </button>
+                        </form>
+
+                        <!-- Footer -->
+                        <div class="mt-8 text-center">
+                            <p class="text-gray-600 dark:text-gray-400">
+                                Already have an account?
+                                <button onclick="showScreen('login-screen')"
+                                    class="text-frozen-blue hover:text-primary-dark font-semibold ml-1 focus-visible:focus rounded px-1 py-1">
+                                    Sign in here
+                                </button>
+                            </p>
+
+                            <div class="mt-6 grid grid-cols-3 gap-4 text-xs text-gray-500">
+                                <div class="flex flex-col items-center">
+                                    <span class="status-dot status-success mb-1"></span>
+                                    <span>Secure</span>
+                                </div>
+                                <div class="flex flex-col items-center">
+                                    <span class="status-dot status-info mb-1"></span>
+                                    <span>2-Min Setup</span>
+                                </div>
+                                <div class="flex flex-col items-center">
+                                    <span class="status-dot status-warning mb-1"></span>
+                                    <span>Free Delivery</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Forgot Password Screen -->
+        <div id="forgot-password-screen" class="screen hidden min-h-screen frozen-bg">
+            <!-- Breadcrumb -->
+            <div class="px-6 border-b border-gray-200 dark:border-gray-700">
+                <div class="breadcrumb">
+                    <a href="index.html" class="breadcrumb-item">
+                        <i class="fas fa-home mr-1"></i>Home
+                    </a>
+                    <button onclick="showScreen('login-screen')" class="breadcrumb-item">Login</button>
+                    <span class="text-frozen-blue dark:text-ice-blue font-medium">Reset Password</span>
+                </div>
+            </div>
+
+            <div class="px-6 py-8">
+                <button onclick="showScreen('login-screen')"
+                    class="mb-8 p-3 rounded-full text-gray-600 dark:text-gray-400 hover:text-frozen-blue hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-all duration-300 focus-visible:focus">
+                    <i class="fas fa-arrow-left text-xl"></i>
+                </button>
+
+                <div class="max-w-md mx-auto">
+                    <!-- Header -->
+                    <div class="text-center mb-10 animate-scale-in">
+                        <div
+                            class="w-24 h-24 mx-auto mb-6 frozen-card p-4 bg-gradient-to-br from-orange-100 to-red-100 dark:from-orange-900/30 dark:to-red-900/30">
+                            <i class="fas fa-key text-4xl text-frozen-blue"></i>
+                        </div>
+                        <h2 class="text-4xl font-bold text-gray-900 dark:text-white mb-3">Reset Password</h2>
+                        <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
+                            Enter your email or phone number to reset your password
+                        </p>
+
+                        <!-- Security Info -->
+                        <div
+                            class="mt-6 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-xl border border-blue-200 dark:border-blue-800">
+                            <div class="flex items-center justify-center text-sm text-blue-700 dark:text-blue-300">
+                                <span class="status-dot status-info"></span>
+                                <span>Secure password reset without email verification</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <div class="frozen-card p-8 animate-fade-in" style="animation-delay: 0.3s;">
+                        <form id="forgot-password-form" class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                    <i class="fas fa-envelope mr-2 text-frozen-blue"></i>Email or Phone Number
+                                </label>
+                                <input type="text" id="forgot-identifier" class="frozen-input w-full"
+                                    placeholder="Enter email or phone number" autocomplete="username">
+                                <span id="forgot-identifier-error"
+                                    class="text-error text-sm hidden flex items-center mt-2">
+                                    <i class="fas fa-exclamation-circle mr-1"></i>
+                                    <span></span>
+                                </span>
+                            </div>
+
+                            <button type="submit" id="forgot-btn"
+                                class="w-full frozen-btn-primary disabled:opacity-50 focus-visible:focus">
+                                <span id="forgot-btn-text">
+                                    <i class="fas fa-arrow-right mr-2"></i>Continue to Reset
+                                </span>
+                                <i id="forgot-btn-spinner" class="fas fa-spinner fa-spin hidden ml-2"></i>
+                            </button>
+                        </form>
+
+                        <!-- Help -->
+                        <div class="mt-8 space-y-4">
+                            <div class="text-center">
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Remember your password?
+                                    <button onclick="showScreen('login-screen')"
+                                        class="text-frozen-blue hover:text-primary-dark font-semibold ml-1 focus-visible:focus rounded px-1 py-1">
+                                        Sign in here
+                                    </button>
+                                </p>
+                            </div>
+
+                            <div
+                                class="bg-blue-50 dark:bg-blue-900/20 rounded-2xl p-6 border border-blue-200 dark:border-blue-700">
+                                <h3 class="font-semibold text-gray-900 dark:text-white mb-3 flex items-center">
+                                    <i class="fas fa-question-circle mr-2 text-accent"></i>Need Help?
+                                </h3>
+                                <div class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+                                    <div class="flex items-center">
+                                        <span class="status-dot status-success"></span>
+                                        <span>Use the email or phone from your account</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="status-dot status-success"></span>
+                                        <span>Instant password reset without verification</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="status-dot status-success"></span>
+                                        <span>Contact support if you need assistance</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reset Password Screen -->
+        <div id="reset-password-screen" class="screen hidden min-h-screen frozen-bg">
+            <div class="px-6 py-8">
+                <div class="max-w-md mx-auto">
+                    <div class="text-center mb-10 animate-scale-in">
+                        <div
+                            class="w-24 h-24 mx-auto mb-6 frozen-card p-4 bg-gradient-to-br from-purple-100 to-pink-100 dark:from-purple-900/30 dark:to-pink-900/30">
+                            <i class="fas fa-key text-4xl text-frozen-blue"></i>
+                        </div>
+                        <h2 class="text-4xl font-bold text-gray-900 dark:text-white mb-3">Create New Password</h2>
+                        <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">Choose a strong password to
+                            secure your account</p>
+                    </div>
+
+                    <div class="frozen-card p-8 animate-fade-in" style="animation-delay: 0.3s;">
+                        <form id="reset-password-form" class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                    <i class="fas fa-lock mr-2 text-frozen-blue"></i>New Password
+                                </label>
+                                <div class="relative">
+                                    <input type="password" id="new-password" class="frozen-input w-full pr-12"
+                                        placeholder="Enter new password" autocomplete="new-password">
+                                    <button type="button" onclick="togglePassword('new-password')"
+                                        class="absolute right-4 top-1/2 transform -translate-y-1/2 p-2 text-gray-500 dark:text-gray-400 hover:text-frozen-blue transition-colors focus-visible:focus rounded-lg">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <span id="new-password-error" class="text-error text-sm hidden flex items-center mt-2">
+                                    <i class="fas fa-exclamation-circle mr-1"></i>
+                                    <span></span>
+                                </span>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-3">
+                                    <i class="fas fa-lock mr-2 text-frozen-blue"></i>Confirm New Password
+                                </label>
+                                <div class="relative">
+                                    <input type="password" id="confirm-new-password" class="frozen-input w-full pr-12"
+                                        placeholder="Confirm new password" autocomplete="new-password">
+                                    <button type="button" onclick="togglePassword('confirm-new-password')"
+                                        class="absolute right-4 top-1/2 transform -translate-y-1/2 p-2 text-gray-500 dark:text-gray-400 hover:text-frozen-blue transition-colors focus-visible:focus rounded-lg">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <span id="confirm-new-password-error"
+                                    class="text-error text-sm hidden flex items-center mt-2">
+                                    <i class="fas fa-exclamation-circle mr-1"></i>
+                                    <span></span>
+                                </span>
+                            </div>
+
+                            <button type="submit" id="reset-password-btn"
+                                class="w-full frozen-btn-primary disabled:opacity-50 focus-visible:focus">
+                                <span id="reset-password-btn-text">
+                                    <i class="fas fa-save mr-2"></i>Update Password
+                                </span>
+                                <i id="reset-password-btn-spinner" class="fas fa-spinner fa-spin hidden ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Modal -->
+        <div id="success-modal"
+            class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-6">
+            <div class="frozen-card p-8 max-w-sm w-full animate-scale-in">
+                <div class="text-center">
+                    <div
+                        class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-green-100 to-emerald-100 dark:from-green-900/30 dark:to-emerald-900/30 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-check text-3xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-3" id="success-title">Success!</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 text-lg leading-relaxed" id="success-message">
+                        Operation completed successfully.</p>
+                    <button onclick="closeModal()" class="w-full frozen-btn-primary focus-visible:focus">
+                        <i class="fas fa-arrow-right mr-2"></i>Continue
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dark mode setup
+        function initializeDarkMode() {
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.classList.add('dark');
+            }
+            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+                if (event.matches) {
+                    document.documentElement.classList.add('dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                }
+            });
+        }
+
+        // Global variables
+        let currentUser = null;
+
+        // Snowfall effect
+        function createSnowflakes() {
+            const snowflakeContainer = document.getElementById('snowflakes');
+            const snowflakeChars = ['❄', '❅', '❆'];
+            
+            setInterval(() => {
+                if (document.querySelectorAll('.snowflake').length < 20) {
+                    const snowflake = document.createElement('div');
+                    snowflake.className = 'snowflake';
+                    snowflake.innerHTML = snowflakeChars[Math.floor(Math.random() * snowflakeChars.length)];
+                    snowflake.style.left = Math.random() * window.innerWidth + 'px';
+                    snowflake.style.fontSize = (Math.random() * 10 + 10) + 'px';
+                    snowflake.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                    snowflake.style.opacity = Math.random() * 0.6 + 0.4;
+                    
+                    snowflakeContainer.appendChild(snowflake);
+                    
+                    // Remove snowflake after animation
+                    setTimeout(() => {
+                        if (snowflake.parentNode) {
+                            snowflake.remove();
+                        }
+                    }, 5000);
+                }
+            }, 300);
+        }
+
+        // Screen management
+        function showScreen(screenId) {
+            updateProgressBar(getScreenProgress(screenId));
+
+            document.querySelectorAll('.screen').forEach(screen => {
+                screen.style.opacity = '0';
+                screen.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    screen.classList.add('hidden');
+                }, 300);
+            });
+
+            setTimeout(() => {
+                const targetScreen = document.getElementById(screenId);
+                targetScreen.classList.remove('hidden');
+                targetScreen.style.opacity = '0';
+                targetScreen.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    targetScreen.style.opacity = '1';
+                    targetScreen.style.transform = 'translateY(0)';
+                }, 50);
+
+                const firstInput = targetScreen.querySelector('input:not([disabled])');
+                if (firstInput) {
+                    setTimeout(() => firstInput.focus(), 400);
+                }
+            }, 300);
+
+            clearErrors();
+        }
+
+        function updateProgressBar(percentage) {
+            const progressBar = document.getElementById('progress-bar');
+            progressBar.style.width = percentage + '%';
+        }
+
+        function getScreenProgress(screenId) {
+            const progressMap = {
+                'welcome-screen': 0,
+                'login-screen': 50,
+                'register-screen': 50,
+                'forgot-password-screen': 50,
+                'reset-password-screen': 100
+            };
+            return progressMap[screenId] || 0;
+        }
+
+        // Toast notifications
+        function showToast(message, type = 'info', duration = 3000) {
+            const toastContainer = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+
+            const icons = {
+                success: 'fas fa-check-circle',
+                error: 'fas fa-exclamation-circle',
+                warning: 'fas fa-exclamation-triangle',
+                info: 'fas fa-info-circle'
+            };
+
+            toast.className = `notification ${type} transform translate-x-full transition-transform duration-300 mb-2 flex items-center`;
+            toast.innerHTML = `
+                <i class="${icons[type]} mr-3 text-lg"></i>
+                <span class="flex-1">${message}</span>
+                <button onclick="this.parentElement.remove()" class="ml-3 text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200">
+                    <i class="fas fa-times"></i>
+                </button>
+            `;
+
+            toastContainer.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.transform = 'translateX(0)';
+            }, 100);
+
+            setTimeout(() => {
+                toast.style.transform = 'translateX(100%)';
+                setTimeout(() => {
+                    if (toast.parentElement) {
+                        toast.remove();
+                    }
+                }, 300);
+            }, duration);
+        }
+
+        // Form validation
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        function validatePhone(phone) {
+            const re = /^[\+]?[1-9][\d]{0,15}$/;
+            return re.test(phone.replace(/\s/g, ''));
+        }
+
+        function validatePassword(password) {
+            const requirements = {
+                length: password.length >= 8,
+                uppercase: /[A-Z]/.test(password),
+                lowercase: /[a-z]/.test(password),
+                number: /\d/.test(password),
+                special: /[!@#$%^&*(),.?":{}|<>]/.test(password)
+            };
+            return requirements;
+        }
+
+        function updatePasswordRequirements(password) {
+            const requirements = validatePassword(password);
+            let score = 0;
+
+            const updateRequirement = (id, met) => {
+                const element = document.getElementById(id);
+                if (!element) return;
+
+                if (met) {
+                    element.className = 'flex items-center text-green-500 transition-colors duration-300';
+                    element.innerHTML = element.innerHTML.replace('fa-times', 'fa-check');
+                    score++;
+                } else {
+                    element.className = 'flex items-center text-red-500 transition-colors duration-300';
+                    element.innerHTML = element.innerHTML.replace('fa-check', 'fa-times');
+                }
+            };
+
+            updateRequirement('pwd-length', requirements.length);
+            updateRequirement('pwd-uppercase', requirements.uppercase);
+            updateRequirement('pwd-lowercase', requirements.lowercase);
+            updateRequirement('pwd-number', requirements.number);
+            updateRequirement('pwd-special', requirements.special);
+
+            updatePasswordStrength(score);
+
+            return Object.values(requirements).every(req => req);
+        }
+
+        function updatePasswordStrength(score) {
+            const strengthBar = document.getElementById('password-strength-bar');
+            const strengthText = document.getElementById('password-strength-text');
+
+            if (!strengthBar || !strengthText) return;
+
+            const percentage = (score / 5) * 100;
+            strengthBar.style.width = percentage + '%';
+
+            if (score <= 2) {
+                strengthBar.className = 'bg-red-500 h-2 rounded-full transition-all duration-300';
+                strengthText.textContent = 'Weak';
+                strengthText.className = 'font-medium text-red-500';
+            } else if (score <= 3) {
+                strengthBar.className = 'bg-yellow-500 h-2 rounded-full transition-all duration-300';
+                strengthText.textContent = 'Fair';
+                strengthText.className = 'font-medium text-yellow-500';
+            } else if (score <= 4) {
+                strengthBar.className = 'bg-blue-500 h-2 rounded-full transition-all duration-300';
+                strengthText.textContent = 'Good';
+                strengthText.className = 'font-medium text-blue-500';
+            } else {
+                strengthBar.className = 'bg-green-500 h-2 rounded-full transition-all duration-300';
+                strengthText.textContent = 'Strong';
+                strengthText.className = 'font-medium text-green-500';
+            }
+        }
+
+        // Error handling
+        function showError(fieldId, message) {
+            const field = document.getElementById(fieldId);
+            const errorElement = document.getElementById(fieldId + '-error');
+
+            if (field) {
+                field.style.borderColor = '#f44336';
+                field.style.backgroundColor = '#fff3f3';
+                field.classList.add('animate-shake');
+                setTimeout(() => field.classList.remove('animate-shake'), 500);
+            }
+
+            if (errorElement) {
+                errorElement.querySelector('span').textContent = message;
+                errorElement.classList.remove('hidden');
+            }
+        }
+
+        function hideError(fieldId) {
+            const field = document.getElementById(fieldId);
+            const errorElement = document.getElementById(fieldId + '-error');
+
+            if (field) {
+                field.style.borderColor = '#e6f3ff';
+                field.style.backgroundColor = 'white';
+            }
+
+            if (errorElement) {
+                errorElement.classList.add('hidden');
+            }
+        }
+
+        function clearErrors() {
+            document.querySelectorAll('[id$="-error"]').forEach(error => {
+                error.classList.add('hidden');
+            });
+            document.querySelectorAll('input').forEach(input => {
+                input.style.borderColor = '';
+                input.style.backgroundColor = '';
+            });
+        }
+
+        // Real-time validation setup
+        function setupRealTimeValidation() {
+            const emailInputs = ['register-email', 'login-identifier'];
+            emailInputs.forEach(inputId => {
+                const input = document.getElementById(inputId);
+                if (input) {
+                    input.addEventListener('input', debounce((e) => {
+                        const value = e.target.value.trim();
+                        if (value && !validateEmail(value) && !validatePhone(value)) {
+                            showError(inputId, 'Please enter a valid email or phone number');
+                        } else if (value) {
+                            hideError(inputId);
+                        } else {
+                            hideError(inputId);
+                        }
+                    }, 500));
+                }
+            });
+
+            const passwordInput = document.getElementById('register-password');
+            if (passwordInput) {
+                passwordInput.addEventListener('input', (e) => {
+                    updatePasswordRequirements(e.target.value);
+                });
+            }
+
+            const confirmPasswordInput = document.getElementById('register-confirm-password');
+            if (confirmPasswordInput) {
+                confirmPasswordInput.addEventListener('input', debounce((e) => {
+                    const password = document.getElementById('register-password').value;
+                    const confirmPassword = e.target.value;
+
+                    if (confirmPassword && password !== confirmPassword) {
+                        showError('register-confirm-password', 'Passwords do not match');
+                    } else if (confirmPassword) {
+                        hideError('register-confirm-password');
+                    } else {
+                        hideError('register-confirm-password');
+                    }
+                }, 500));
+            }
+        }
+
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                const later = () => {
+                    clearTimeout(timeout);
+                    func(...args);
+                };
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+            };
+        }
+
+        // Password visibility toggle
+        function togglePassword(inputId) {
+            const input = document.getElementById(inputId);
+            const icon = input.nextElementSibling.querySelector('i');
+
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.className = 'fas fa-eye-slash';
+            } else {
+                input.type = 'password';
+                icon.className = 'fas fa-eye';
+            }
+        }
+
+        // Button loading state
+        function setButtonLoading(buttonId, loading) {
+            const button = document.getElementById(buttonId);
+            const text = document.getElementById(buttonId + '-text');
+            const spinner = document.getElementById(buttonId + '-spinner');
+
+            if (loading) {
+                button.disabled = true;
+                button.style.opacity = '0.75';
+                spinner.classList.remove('hidden');
+            } else {
+                button.disabled = false;
+                button.style.opacity = '1';
+                spinner.classList.add('hidden');
+            }
+        }
+
+        // Form handlers
+        document.getElementById('login-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            clearErrors();
+
+            const identifier = document.getElementById('login-identifier').value.trim();
+            const password = document.getElementById('login-password').value;
+
+            let hasError = false;
+
+            if (!identifier) {
+                showError('login-identifier', 'Please enter your email or phone number');
+                hasError = true;
+            } else if (!validateEmail(identifier) && !validatePhone(identifier)) {
+                showError('login-identifier', 'Please enter a valid email or phone number');
+                hasError = true;
+            }
+
+            if (!password) {
+                showError('login-password', 'Please enter your password');
+                hasError = true;
+            } else if (password.length < 6) {
+                showError('login-password', 'Password must be at least 6 characters');
+                hasError = true;
+            }
+
+            if (hasError) {
+                showToast('Please correct the errors above', 'error');
+                return;
+            }
+
+            setButtonLoading('login-btn', true);
+            showToast('Authenticating your credentials...', 'info');
+
+            setTimeout(() => {
+                setButtonLoading('login-btn', false);
+
+                currentUser = {
+                    identifier: identifier,
+                    name: extractNameFromEmail(identifier)
+                };
+
+                showToast('Login successful! Welcome to PAKEEZA FROZEN...', 'success');
+                showModal('Authentication Successful',
+                    `Welcome back to PAKEEZA FROZEN, ${currentUser.name}! Start shopping for premium frozen foods now.`,
+                    () => {
+                        window.location.href = 'dashboard.html';
+                    });
+            }, 2000);
+        });
+
+        document.getElementById('register-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            clearErrors();
+
+            const name = document.getElementById('register-name').value.trim();
+            const email = document.getElementById('register-email').value.trim();
+            const phone = document.getElementById('register-phone').value.trim();
+            const password = document.getElementById('register-password').value;
+            const confirmPassword = document.getElementById('register-confirm-password').value;
+            const termsAccepted = document.getElementById('register-terms').checked;
+
+            let hasError = false;
+
+            if (!name || name.length < 2) {
+                showError('register-name', 'Please enter your full name (at least 2 characters)');
+                hasError = true;
+            }
+
+            if (!email || !validateEmail(email)) {
+                showError('register-email', 'Please enter a valid email address');
+                hasError = true;
+            }
+
+            if (!phone || !validatePhone(phone)) {
+                showError('register-phone', 'Please enter a valid phone number');
+                hasError = true;
+            }
+
+            if (!updatePasswordRequirements(password)) {
+                showError('register-password', 'Password does not meet security requirements');
+                hasError = true;
+            }
+
+            if (password !== confirmPassword) {
+                showError('register-confirm-password', 'Passwords do not match');
+                hasError = true;
+            }
+
+            if (!termsAccepted) {
+                showError('register-terms', 'You must agree to the Terms and Conditions to proceed');
+                hasError = true;
+            }
+
+            if (hasError) {
+                showToast('Please correct the errors above', 'error');
+                return;
+            }
+
+            setButtonLoading('register-btn', true);
+            showToast('Creating your account...', 'info');
+
+            setTimeout(() => {
+                setButtonLoading('register-btn', false);
+
+                currentUser = { name, email, phone };
+
+                showToast('Account created successfully!', 'success');
+                showModal('Registration Successful',
+                    `Congratulations ${name}! Your PAKEEZA FROZEN account has been created successfully. You can now sign in to access premium frozen foods.`,
+                    () => {
+                        showScreen('login-screen');
+                    });
+            }, 2500);
+        });
+
+        document.getElementById('forgot-password-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            clearErrors();
+
+            const identifier = document.getElementById('forgot-identifier').value.trim();
+
+            if (!identifier) {
+                showError('forgot-identifier', 'Please enter your email or phone number');
+                showToast('Please enter your email or phone number', 'error');
+                return;
+            }
+
+            if (!validateEmail(identifier) && !validatePhone(identifier)) {
+                showError('forgot-identifier', 'Please enter a valid email or phone number');
+                showToast('Please enter a valid email or phone number', 'error');
+                return;
+            }
+
+            setButtonLoading('forgot-btn', true);
+            showToast('Verifying account...', 'info');
+
+            setTimeout(() => {
+                setButtonLoading('forgot-btn', false);
+                showToast('Account verified! Continue to reset password.', 'success');
+                showScreen('reset-password-screen');
+            }, 2000);
+        });
+
+        document.getElementById('reset-password-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            clearErrors();
+
+            const newPassword = document.getElementById('new-password').value;
+            const confirmPassword = document.getElementById('confirm-new-password').value;
+
+            let hasError = false;
+
+            if (!newPassword) {
+                showError('new-password', 'Please enter a new password');
+                hasError = true;
+            } else if (newPassword.length < 8) {
+                showError('new-password', 'Password must be at least 8 characters');
+                hasError = true;
+            }
+
+            if (newPassword !== confirmPassword) {
+                showError('confirm-new-password', 'Passwords do not match');
+                hasError = true;
+            }
+
+            if (hasError) {
+                showToast('Please correct the errors above', 'error');
+                return;
+            }
+
+            setButtonLoading('reset-password-btn', true);
+            showToast('Updating your password...', 'info');
+
+            setTimeout(() => {
+                setButtonLoading('reset-password-btn', false);
+
+                showToast('Password updated successfully!', 'success');
+                showModal('Password Reset Successful',
+                    'Your password has been updated successfully! You can now sign in with your new password.',
+                    () => {
+                        showScreen('login-screen');
+                    });
+            }, 2000);
+        });
+
+        // Social login
+        function socialLogin(provider) {
+            const providerName = provider.charAt(0).toUpperCase() + provider.slice(1);
+            showToast(`Redirecting to ${providerName}...`, 'info');
+
+            setTimeout(() => {
+                showModal('Social Login Demo',
+                    `${providerName} OAuth integration would be implemented here for PAKEEZA FROZEN. This would redirect to ${providerName}'s authentication servers and handle the secure callback.`,
+                    () => { });
+            }, 1000);
+        }
+
+        // Modal handling
+        function showModal(title, message, callback) {
+            document.getElementById('success-title').textContent = title;
+            document.getElementById('success-message').textContent = message;
+            const modal = document.getElementById('success-modal');
+
+            modal.classList.remove('hidden');
+            modal.style.opacity = '0';
+            modal.style.transform = 'scale(0.9)';
+
+            setTimeout(() => {
+                modal.style.opacity = '1';
+                modal.style.transform = 'scale(1)';
+            }, 50);
+
+            window.modalCallback = callback;
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('success-modal');
+            modal.style.opacity = '0';
+            modal.style.transform = 'scale(0.95)';
+
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                if (window.modalCallback) {
+                    window.modalCallback();
+                    window.modalCallback = null;
+                }
+            }, 300);
+        }
+
+        // Utility functions
+        function extractNameFromEmail(email) {
+            if (validateEmail(email)) {
+                const localPart = email.split('@')[0];
+                return localPart.split('.').map(part =>
+                    part.charAt(0).toUpperCase() + part.slice(1)
+                ).join(' ');
+            }
+            return 'Customer';
+        }
+
+        function showTerms() {
+            showModal('Terms and Conditions',
+                'Welcome to PAKEEZA FROZEN! By using our services, you agree to our terms of service, quality guarantee, delivery policies, and payment terms. We ensure the highest quality frozen foods with proper cold chain management.',
+                () => { });
+        }
+
+        function showPrivacy() {
+            showModal('Privacy Policy',
+                'At PAKEEZA FROZEN, we protect your privacy. We collect your information to provide better service, process orders, and ensure delivery. Your data is secured and never shared with third parties without consent.',
+                () => { });
+        }
+
+        // Keyboard navigation
+        function setupKeyboardNavigation() {
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    const modal = document.getElementById('success-modal');
+                    if (!modal.classList.contains('hidden')) {
+                        closeModal();
+                    }
+                }
+            });
+        }
+
+        // Initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeDarkMode();
+            setupRealTimeValidation();
+            setupKeyboardNavigation();
+            createSnowflakes();
+
+            document.querySelectorAll('.screen').forEach(screen => {
+                screen.style.transition = 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+            });
+
+            updateProgressBar(0);
+            showToast('Welcome to PAKEEZA FROZEN! ❄️ Premium Quality Guaranteed', 'success', 4000);
+        });
+    </script>
+</body>
+
+</html>

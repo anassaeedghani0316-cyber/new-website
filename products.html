@@ -1,0 +1,1896 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakeeza Frozen Foods</title>
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj48cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IiMxNkE2N0EiIHJ4PSI4Ii8+PHRleHQgeD0iMTYiIHk9IjIyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSI+UDwvdGV4dD48L3N2Zz4="
+        type="image/svg+xml">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #16A67A;
+            --primary-dark: #138960;
+            --primary-light: #20C997;
+            --secondary: #FF6B35;
+            --secondary-dark: #E55A2B;
+            --secondary-light: #FF8A5B;
+            --accent: #FFC107;
+            --accent-dark: #FFB300;
+            --dark: #0f172a;
+            --darker: #020617;
+            --light: #ffffff;
+            --gray-50: #f8fafc;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-300: #cbd5e1;
+            --gray-400: #94a3b8;
+            --gray-500: #64748b;
+            --gray-600: #475569;
+            --gray-700: #334155;
+            --gray-800: #1e293b;
+            --gray-900: #0f172a;
+            --custom-dark: #1E293A;
+            --gradient-primary: linear-gradient(135deg, #642C23 0%, #642C23 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-dark) 100%);
+            --gradient-hero: linear-gradient(135deg, rgba(22, 166, 122, 0.9) 0%, rgba(255, 107, 53, 0.8) 100%);
+            --gradient-custom: linear-gradient(135deg, var(--custom-dark) 0%, #2D3748 100%);
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            line-height: 1.6;
+            color: var(--gray-900);
+            background-color: var(--light);
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.85);
+            z-index: -1;
+        }
+
+        /* Dark mode support */
+        .dark {
+            background-color: var(--gray-900) !important;
+            color: var(--gray-100) !important;
+        }
+
+        .dark::before {
+            background: rgba(15, 23, 42, 0.85);
+        }
+
+        .dark .main-header.scrolled {
+            background: rgba(15, 23, 42, 0.95) !important;
+            border-bottom: 1px solid var(--gray-800) !important;
+        }
+
+        .dark .product-card,
+        .dark .contact-form {
+            background: var(--gray-800) !important;
+            border: 1px solid var(--gray-700) !important;
+        }
+
+        .dark .team-card {
+            background: var(--gray-800) !important;
+        }
+
+        .dark .section-title {
+            color: var(--gray-100) !important;
+        }
+
+        .dark .product-title,
+        .dark .team-name {
+            color: var(--gray-100) !important;
+        }
+
+        .dark .products-section,
+        .dark .product-section,
+        .dark .category-section,
+        .dark .team-section {
+            background: var(--gray-800) !important;
+        }
+
+        .dark .about-content h2 {
+            color: var(--gray-100) !important;
+        }
+
+        .dark .form-control {
+            background: var(--gray-700) !important;
+            border-color: var(--gray-600) !important;
+            color: var(--gray-100) !important;
+        }
+
+        .dark .form-control:focus {
+            background: var(--gray-600) !important;
+        }
+
+        .dark .form-label {
+            color: var(--gray-300) !important;
+        }
+
+        .dark .dropdown-menu {
+            background: var(--gray-800) !important;
+            border: 1px solid var(--gray-700) !important;
+        }
+
+        .dark .dropdown-item {
+            color: var(--gray-300) !important;
+        }
+
+        .dark .dropdown-item:hover {
+            background: var(--gray-700) !important;
+            color: var(--primary-light) !important;
+        }
+
+        .dark .category-title {
+            color: var(--primary-light) !important;
+        }
+
+        /* ===== HEADER STYLES ===== */
+        .top-social-header {
+            background: linear-gradient(135deg, var(--custom-dark) 0%, var(--darker) 100%);
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1040;
+            backdrop-filter: blur(10px);
+        }
+
+        .dark .top-social-header {
+            background: linear-gradient(135deg, var(--darker) 0%, var(--custom-dark) 100%);
+        }
+
+        .top-social-header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-info a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+            font-size: 0.85rem;
+        }
+
+        .contact-info a:hover {
+            color: white;
+            transform: translateY(-1px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .social-links a {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: var(--transition);
+            backdrop-filter: blur(4px);
+            font-size: 0.9rem;
+        }
+
+        .social-links a:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px) scale(1.05);
+        }
+
+        /* Main Header */
+        .main-header {
+            background: transparent;
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 60px;
+            z-index: 1000;
+            transition: var(--transition);
+            padding: 1rem 0;
+        }
+
+        .main-header.scrolled {
+            box-shadow: var(--shadow-lg);
+            background: rgba(255, 255, 255, 0.95);
+            border-bottom: 1px solid var(--gray-200);
+            padding: 0.75rem 0;
+            top: 0;
+        }
+
+        .navbar-brand {
+            font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+            font-weight: 800;
+            color: white !important;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            transition: var(--transition);
+        }
+
+        .main-header.scrolled .navbar-brand {
+            color: var(--primary) !important;
+        }
+
+        .brand-logo {
+            width: clamp(50px, 7vw, 60px);
+            height: clamp(50px, 7vw, 60px);
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: clamp(1.5rem, 2.5vw, 1.8rem);
+            font-weight: bold;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .brand-text .main-text {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            line-height: 0.9;
+            letter-spacing: -0.5px;
+            font-weight: 900;
+        }
+
+        .brand-text .first-name {
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .brand-text .last-name {
+            color: var(--accent);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .main-header.scrolled .brand-text .first-name {
+            color: var(--primary);
+            text-shadow: none;
+        }
+
+        .main-header.scrolled .brand-text .last-name {
+            color: var(--secondary);
+            text-shadow: none;
+        }
+
+        .brand-subtitle {
+            font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.2;
+            margin-top: 2px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        }
+
+        .main-header.scrolled .brand-subtitle {
+            color: var(--gray-600);
+            text-shadow: none;
+        }
+
+        .navbar-nav .nav-link {
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            transition: var(--transition);
+            position: relative;
+            font-size: 0.95rem;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        }
+
+        .main-header.scrolled .navbar-nav .nav-link {
+            color: var(--gray-700);
+            text-shadow: none;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: white;
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .main-header.scrolled .navbar-nav .nav-link:hover,
+        .main-header.scrolled .navbar-nav .nav-link.active {
+            color: var(--primary);
+            background-color: rgba(22, 166, 122, 0.1);
+        }
+
+        /* Dropdown styles */
+        .dropdown-menu {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            box-shadow: var(--shadow-xl);
+            padding: 0.5rem 0;
+            margin-top: 0.5rem;
+            min-width: 220px;
+        }
+
+        .dropdown-menu-wide {
+            min-width: 320px;
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+
+        .dropdown-item {
+            color: var(--gray-700);
+            padding: 0.75rem 1.5rem;
+            transition: var(--transition);
+            font-size: 0.9rem;
+            border: none;
+            background: transparent;
+        }
+
+        .dropdown-item:hover {
+            background-color: rgba(22, 166, 122, 0.1);
+            color: var(--primary);
+            transform: translateX(5px);
+        }
+
+        .dropdown-header {
+            font-weight: 600;
+            color: var(--primary) !important;
+            font-size: 0.85rem;
+            padding: 0.5rem 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .dropdown-divider {
+            border-color: rgba(22, 166, 122, 0.2);
+            margin: 0.5rem 0;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .cta-button {
+            background: var(--gradient-primary);
+            color: white !important;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            font-size: 0.9rem;
+            white-space: nowrap;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+            color: white !important;
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Mobile Menu Toggle Animation */
+        .navbar-toggler {
+            border: none;
+            padding: 0.5rem;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+
+        .navbar-toggler-icon {
+            background-image: none;
+            width: 24px;
+            height: 2px;
+            background: white;
+            position: relative;
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .navbar-toggler-icon::before,
+        .navbar-toggler-icon::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 2px;
+            background: white;
+            transition: var(--transition);
+            border-radius: 2px;
+            left: 0;
+        }
+
+        .navbar-toggler-icon::before {
+            top: -8px;
+        }
+
+        .navbar-toggler-icon::after {
+            top: 8px;
+        }
+
+        /* When menu is open - transform to cross */
+        .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+            background: transparent;
+        }
+
+        .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::before {
+            transform: rotate(45deg);
+            top: 0;
+        }
+
+        .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::after {
+            transform: rotate(-45deg);
+            top: 0;
+        }
+
+        /* Scrolled state styles */
+        .main-header.scrolled .navbar-toggler {
+            background: rgba(22, 166, 122, 0.1);
+        }
+
+        .main-header.scrolled .navbar-toggler-icon,
+        .main-header.scrolled .navbar-toggler-icon::before,
+        .main-header.scrolled .navbar-toggler-icon::after {
+            background: var(--primary);
+        }
+
+        /* Products Section */
+        .category-section {
+            padding: clamp(60px, 12vh, 100px) 0;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius-lg);
+            margin: 2rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--gray-900);
+        }
+
+        .section-subtitle {
+            font-size: clamp(1rem, 2.2vw, 1.1rem);
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--gray-600);
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .category-title {
+            font-size: clamp(1.75rem, 4vw, 2.25rem);
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .category-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            padding: 0;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            border: 1px solid var(--gray-200);
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-primary);
+            transform: scaleX(0);
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .product-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .product-card .card-body {
+            padding: clamp(1.5rem, 4vw, 2rem);
+        }
+
+        .product-img-container {
+            height: clamp(200px, 30vh, 250px);
+            background: var(--gradient-primary);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .product-placeholder-icon {
+            font-size: clamp(3rem, 6vw, 4rem);
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .product-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 1rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-align: center;
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-overlay {
+            transform: translateY(0);
+        }
+
+        .product-title {
+            font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--gray-900);
+            line-height: 1.3;
+        }
+
+        .product-price {
+            font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .add-to-cart-btn {
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 8px;
+            padding: 0.75rem 1.25rem;
+            font-weight: 600;
+            font-size: clamp(0.85rem, 1.8vw, 0.9rem);
+            transition: var(--transition);
+            white-space: nowrap;
+            color: white !important;
+        }
+
+        .add-to-cart-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            background: var(--gradient-primary);
+        }
+
+        /* Custom Alert Styles */
+        .custom-alert {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-xl);
+            backdrop-filter: blur(20px);
+            border-left: 5px solid var(--accent);
+        }
+
+        .custom-alert .alert-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .custom-alert .alert-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .custom-alert .alert-title {
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin: 0;
+        }
+
+        .custom-alert .alert-content {
+            font-size: 1rem;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+        }
+
+        .custom-alert .alert-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 1rem;
+        }
+
+        .custom-alert .btn-close {
+            filter: invert(1);
+            opacity: 0.8;
+        }
+
+        .custom-alert .btn-close:hover {
+            opacity: 1;
+        }
+
+        .custom-alert .btn-confirm {
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            font-weight: 600;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+
+        .custom-alert .btn-confirm:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--custom-dark) 0%, var(--darker) 100%);
+            color: var(--gray-300);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><radialGradient id="footergrad" cx="50%" cy="50%" r="50%"><stop offset="0%" style="stop-color:rgba(22,166,122,0.1);stop-opacity:1" /><stop offset="100%" style="stop-color:rgba(22,166,122,0);stop-opacity:0" /></radialGradient></defs><circle cx="150" cy="150" r="100" fill="url(%23footergrad)"/><circle cx="850" cy="200" r="80" fill="url(%23footergrad)"/><circle cx="500" cy="800" r="120" fill="url(%23footergrad)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .footer-main {
+            padding: clamp(60px, 10vh, 80px) 0 clamp(40px, 6vh, 60px);
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: bold;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .footer-brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-brand-text .main-text {
+            font-size: 1.5rem;
+            font-weight: 900;
+            line-height: 0.9;
+            letter-spacing: -0.5px;
+        }
+
+        .footer-brand-text .first-name {
+            color: white;
+        }
+
+        .footer-brand-text .last-name {
+            color: var(--accent);
+        }
+
+        .footer-brand-subtitle {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--gray-400);
+            margin-top: 2px;
+        }
+
+        .footer-description {
+            color: var(--gray-400);
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-social a {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--gray-300);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: var(--transition);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-social a:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .footer h5 {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            font-size: clamp(1rem, 2.2vw, 1.25rem);
+            position: relative;
+            padding-bottom: 0.75rem;
+        }
+
+        .footer h5::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: clamp(0.85rem, 1.8vw, 0.95rem);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-light);
+            transform: translateX(5px);
+        }
+
+        .footer-links a i {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: clamp(20px, 4vh, 30px) 0;
+            margin-top: 0;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .footer-bottom-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-bottom-links a {
+            color: var(--gray-500);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: var(--transition);
+        }
+
+        .footer-bottom-links a:hover {
+            color: var(--primary-light);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .animate-on-scroll.animate {
+            animation-play-state: running;
+        }
+
+        .hover-lift {
+            transition: var(--transition);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-5px);
+        }
+
+        /* ===== UPDATED MOBILE MENU STYLES WITH #1E293A COLOR ===== */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background: var(--custom-dark) !important;
+                border-radius: 15px;
+                margin-top: 1rem;
+                padding: 1rem;
+                box-shadow: var(--shadow-xl);
+                backdrop-filter: blur(20px);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+            .navbar-nav .nav-link {
+                color: rgba(255, 255, 255, 0.9) !important;
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3) !important;
+                padding: 0.75rem 1rem;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                margin-bottom: 0.25rem;
+                border-radius: 8px;
+                transition: var(--transition);
+            }
+
+            .navbar-nav .nav-link:hover,
+            .navbar-nav .nav-link.active {
+                color: white !important;
+                background-color: rgba(255, 255, 255, 0.2);
+                transform: translateY(-2px);
+            }
+
+            .dropdown-menu {
+                background: rgba(255, 255, 255, 0.95) !important;
+                backdrop-filter: blur(20px);
+                border: 1px solid rgba(255, 255, 255, 0.3);
+                border-radius: 12px;
+                box-shadow: var(--shadow-xl);
+                padding: 0.5rem 0;
+                margin-top: 0.5rem;
+            }
+
+            .dropdown-item {
+                color: var(--gray-700) !important;
+                padding: 0.75rem 1.5rem;
+                transition: var(--transition);
+            }
+
+            .dropdown-item:hover {
+                background-color: rgba(22, 166, 122, 0.1);
+                color: var(--primary) !important;
+                transform: translateX(5px);
+            }
+
+            .dropdown-header {
+                color: var(--primary) !important;
+            }
+
+            .buttons {
+                flex-direction: column;
+                gap: 0.75rem;
+                margin-top: 1rem;
+                padding-top: 1rem;
+                border-top: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+            .cta-button {
+                font-size: 0.9rem;
+                padding: 0.7rem 1.25rem;
+                text-align: center;
+                width: 100%;
+                justify-content: center;
+                background: rgba(255, 255, 255, 0.2);
+                border: 2px solid rgba(255, 255, 255, 0.3);
+                color: white !important;
+            }
+
+            .cta-button:hover {
+                background: rgba(255, 255, 255, 0.3);
+                border-color: rgba(255, 255, 255, 0.5);
+                transform: translateY(-2px);
+            }
+
+            .category-section {
+                margin: 1rem;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+
+            .footer-brand {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .footer-social {
+                justify-content: center;
+            }
+
+            .footer-bottom-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-bottom-links {
+                justify-content: center;
+            }
+
+            .category-section {
+                margin: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-social-header">
+        <div class="container">
+            <div class="top-social-header-content">
+                <div class="contact-info">
+                    <a href="tel:+923350519279">
+                        <i class="fas fa-phone"></i>
+                        +92 335 0519 279
+                    </a>
+                    <a href="mailto:info@pakeezafrozen.com">
+                        <i class="fas fa-envelope"></i>
+                        info@pakeezafrozen.com
+                    </a>
+                    <a href="#">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Islamabad Bahria Town
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <a class="navbar-brand" href="#home">
+                    <div class="brand-logo">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <div class="brand-text">
+                        <div class="main-text">
+                            <span class="first-name">PAKEEZA</span>
+                            <span class="last-name">FROZEN</span>
+                        </div>
+                        <div class="brand-subtitle">Premium Quality Foods</div>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="products.html" id="productsDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Products
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-wide" aria-labelledby="productsDropdown">
+                                <li><a class="dropdown-item" href="#categories"><i class="fas fa-th-large"></i> All
+                                        Products</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li class="dropdown-header"><i class="fas fa-play"></i> Samosas</li>
+                                <li><a class="dropdown-item ps-4" href="#aaloo-samosa">• Aaloo Samosa</a></li>
+                                <li><a class="dropdown-item ps-4" href="#behari-samosa">• Behari Samosa</a></li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-samosa">• Chicken Samosa</a></li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-tikka-samosa">• Chicken Tikka
+                                        Samosa</a></li>
+                                <li><a class="dropdown-item ps-4" href="#veg-cheese-samosa">• Vegetable Cheese
+                                        Samosa</a></li>
+                                <li><a class="dropdown-item ps-4" href="#beef-samosa">• Beef Samosa</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li class="dropdown-header"><i class="fas fa-play"></i> Rolls</li>
+                                <li><a class="dropdown-item ps-4" href="#veg-cheese-roll">• Vegetable Cheese Roll</a>
+                                </li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-veg-roll">• Chicken Vegetable Roll</a>
+                                </li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-flying-saucer">• Chicken Flying Saucer
+                                        Roll</a></li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-tikka-roll">• Chicken Tikka Roll</a>
+                                </li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li class="dropdown-header"><i class="fas fa-play"></i> Kababs</li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-shami">• Chicken Shami Kabab</a></li>
+                                <li><a class="dropdown-item ps-4" href="#beef-shami">• Beef Shami Kabab</a></li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-seekh">• Chicken Seekh Kabab</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li class="dropdown-header"><i class="fas fa-play"></i> Others</li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-cutlet">• Chicken Vegetable Cutlet</a>
+                                </li>
+                                <li><a class="dropdown-item ps-4" href="#chicken-kofta">• Chicken Kofta</a></li>
+                                <li><a class="dropdown-item ps-4" href="#beef-kofta">• Beef Kofta</a></li>
+                                <li><a class="dropdown-item ps-4" href="#roll-patti">• Roll Patti</a></li>
+                                <li><a class="dropdown-item ps-4" href="#samosa-patti">• Samosa Patti</a></li>
+                                <li><a class="dropdown-item ps-4" href="#bhallay">• Bhallay</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#team">Team</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#reviews">Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="buttons">
+                        <a href="#contact" class="cta-button">
+                            <i class="fas fa-shopping-cart"></i>
+                            Order Now
+                        </a>
+                        <a href="#contact" class="cta-button">
+                            <i class="fas fa-user"></i>
+                            User Login
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Product Categories -->
+    <section class="category-section" id="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-on-scroll">Our Products</h2>
+                <p class="section-subtitle animate-on-scroll">
+                    Browse our complete range of products organized by categories for easy selection.
+                </p>
+            </div>
+
+            <!-- Samosas Category -->
+            <div class="mb-5" id="all-samosas">
+                <h3 class="category-title animate-on-scroll">Samosas</h3>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6" id="aaloo-samosa">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-utensils product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Aloo Samosa</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Aloo Samosa (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨200</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="behari-samosa">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-drumstick-bite product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Bihari Samosa</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Bihari Samosa (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨250</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="chicken-samosa">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-drumstick-bite product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Samosa</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Samosa (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨350</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="chicken-tikka-samosa">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-fire product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Tikka Samosa</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Tikka Samosa (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨350</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6 mt-4" id="veg-cheese-samosa">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-cheese product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Vegetable Cheese Samosa</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Vegetable Cheese Samosa (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨300</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6 mt-4" id="beef-samosa">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-hamburger product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Beef Samosa</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Beef Samosa (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨375</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rolls Category -->
+            <div class="mb-5" id="all-rolls">
+                <h3 class="category-title animate-on-scroll">Rolls</h3>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6" id="veg-cheese-roll">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-cheese product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Vegetable Cheese Roll</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Vegetable Cheese Roll (10 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨350</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="chicken-veg-roll">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-seedling product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Vegetable Roll</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Vegetable Roll (10 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨300</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="chicken-flying-saucer">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-circle product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Flying Saucer Roll</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Flying Saucer Roll (6 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨300</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="chicken-tikka-roll">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-fire product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Tikka Roll</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Tikka Roll (6 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨300</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kababs Category -->
+            <div class="mb-5" id="all-kababs">
+                <h3 class="category-title animate-on-scroll">Kababs</h3>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6" id="chicken-shami">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-drumstick-bite product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Shami Kabab</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Shami Kabab (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨450</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="beef-shami">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-hamburger product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Beef Shami Kabab</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Beef Shami Kabab (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨475</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="chicken-seekh">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-utensils product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Seekh Kabab</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Seekh Kabab (8 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨475</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Others Category -->
+            <div id="all-others">
+                <h3 class="category-title animate-on-scroll">Other Products</h3>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6" id="chicken-cutlet">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-cookie-bite product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Vegetable Cutlet</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Vegetable Cutlet (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨400</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="chicken-kofta">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-circle product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Chicken Kofta</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Chicken Kofta (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨475</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="beef-kofta">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-circle product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Beef Kofta</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Beef Kofta (12 Piece)</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨575</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6" id="roll-patti">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-layer-group product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Roll Patti</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Roll Patti</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨80</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6 mt-4" id="samosa-patti">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-layer-group product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Samosa Patti</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Samosa Patti</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨60</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6 mt-4" id="bhallay">
+                        <div class="card product-card animate-on-scroll hover-lift">
+                            <div class="product-img-container">
+                                <i class="fas fa-circle product-placeholder-icon"></i>
+                                <div class="product-overlay">
+                                    <span>Bhallay</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title product-title">Bhallay</h5>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="product-price">₨140</span>
+                                    <button class="btn btn-sm btn-primary add-to-cart-btn">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <div class="footer-logo">
+                                <i class="fas fa-snowflake"></i>
+                            </div>
+                            <div class="footer-brand-text">
+                                <div class="main-text">
+                                    <span class="first-name">PAKEEZA</span>
+                                    <span class="last-name">FROZEN</span>
+                                </div>
+                                <div class="footer-brand-subtitle">Premium Quality Foods</div>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Delivering premium quality frozen foods with authentic taste and nutrition.
+                            From traditional delicacies to modern favorites, we bring freshness to your table
+                            with every product.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#categories"><i class="fas fa-chevron-right"></i> Our Products</a></li>
+                            <li><a href="#team"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+                            <li><a href="#reviews"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+                            <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h5>Product Categories</h5>
+                        <ul class="footer-links">
+                            <li><a href="#all-samosas"><i class="fas fa-utensils"></i> Samosas</a></li>
+                            <li><a href="#all-rolls"><i class="fas fa-layer-group"></i> Rolls</a></li>
+                            <li><a href="#all-kababs"><i class="fas fa-drumstick-bite"></i> Kababs</a></li>
+                            <li><a href="#all-others"><i class="fas fa-cookie-bite"></i> Other Items</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h5>Contact Info</h5>
+                        <div>
+                            <div
+                                style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; color: var(--gray-400); font-size: 0.9rem;">
+                                <i class="fas fa-map-marker-alt" style="width: 20px; color: var(--primary-light);"></i>
+                                <span>Islamabad Bahria Town<br>Pakistan</span>
+                            </div>
+                            <div
+                                style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; color: var(--gray-400); font-size: 0.9rem;">
+                                <i class="fas fa-phone" style="width: 20px; color: var(--primary-light);"></i>
+                                <span>+92 335 0519 279</span>
+                            </div>
+                            <div
+                                style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; color: var(--gray-400); font-size: 0.9rem;">
+                                <i class="fas fa-envelope" style="width: 20px; color: var(--primary-light);"></i>
+                                <span>info@pakeezafrozen.com</span>
+                            </div>
+                            <div
+                                style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; color: var(--gray-400); font-size: 0.9rem;">
+                                <i class="fas fa-clock" style="width: 20px; color: var(--primary-light);"></i>
+                                <span>Mon - Sat: 8:00 AM - 8:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Pakeeza Frozen Foods. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Return Policy</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Dark mode detection and handling
+        function initializeDarkMode() {
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.body.classList.add('dark');
+            }
+
+            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+                if (event.matches) {
+                    document.body.classList.add('dark');
+                } else {
+                    document.body.classList.remove('dark');
+                }
+            });
+        }
+
+        // Custom Alert Function with Brand Colors
+        function showAlert(message, title = 'Success!') {
+            const modal = document.createElement('div');
+            modal.className = 'position-fixed top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center';
+            modal.style.backgroundColor = 'rgba(0, 0, 0, 0.5)';
+            modal.style.zIndex = '9999';
+            modal.innerHTML = `
+                <div class="custom-alert p-4" style="max-width: 450px; width: 90%; animation: slideInRight 0.5s ease;">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div class="alert-header">
+                            <div class="alert-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <h5 class="alert-title m-0">${title}</h5>
+                        </div>
+                        <button type="button" class="btn-close" onclick="this.closest('.position-fixed').remove()"></button>
+                    </div>
+                    <div class="alert-content">
+                        ${message}
+                    </div>
+                    <div class="alert-actions">
+                        <button type="button" class="btn btn-confirm" onclick="this.closest('.position-fixed').remove()">
+                            <i class="fas fa-thumbs-up me-2"></i>OK
+                        </button>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+            return modal;
+        }
+
+        // Header scroll effect
+        let lastScrollY = window.scrollY;
+        let ticking = false;
+
+        function updateHeader() {
+            const header = document.querySelector('.main-header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            ticking = false;
+        }
+
+        function requestTick() {
+            if (!ticking) {
+                requestAnimationFrame(updateHeader);
+                ticking = true;
+            }
+        }
+
+        window.addEventListener('scroll', requestTick, { passive: true });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = window.innerWidth < 768 ? 70 : 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animation elements
+        function initializeAnimations() {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            elements.forEach(element => {
+                observer.observe(element);
+            });
+        }
+
+        // Add to cart functionality
+        function initializeAddToCart() {
+            const addToCartBtns = document.querySelectorAll('.add-to-cart-btn');
+            addToCartBtns.forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const productCard = this.closest('.product-card');
+                    const productTitle = productCard.querySelector('.product-title').textContent;
+                    const productPrice = productCard.querySelector('.product-price').textContent;
+
+                    // Visual feedback
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<i class="fas fa-check me-2"></i>Added!';
+                    this.style.backgroundColor = '#28a745';
+
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        this.style.backgroundColor = '';
+                    }, 2000);
+
+                    showAlert(`${productTitle} has been added to your cart for ${productPrice}`, 'Item Added to Cart!');
+                });
+            });
+        }
+
+        // Mobile menu handling with cross animation
+        function initializeMobileMenu() {
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link:not(.dropdown-toggle)');
+
+            if (!navbarToggler || !navbarCollapse) return;
+
+            // Bootstrap collapse events for animation
+            navbarCollapse.addEventListener('show.bs.collapse', function () {
+                navbarToggler.setAttribute('aria-expanded', 'true');
+            });
+
+            navbarCollapse.addEventListener('hide.bs.collapse', function () {
+                navbarToggler.setAttribute('aria-expanded', 'false');
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function () {
+                    if (navbarCollapse.classList.contains('show')) {
+                        navbarToggler.click();
+                    }
+                });
+            });
+
+            document.addEventListener('click', function (event) {
+                const isClickInsideNav = navbarCollapse.contains(event.target) || navbarToggler.contains(event.target);
+                if (!isClickInsideNav && navbarCollapse.classList.contains('show')) {
+                    navbarToggler.click();
+                }
+            });
+        }
+
+        // Initialize all functionality
+        function initialize() {
+            initializeDarkMode();
+            initializeAnimations();
+            initializeAddToCart();
+            initializeMobileMenu();
+
+            window.addEventListener('scroll', requestTick, { passive: true });
+        }
+
+        // Load event listeners
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initialize);
+        } else {
+            initialize();
+        }
+
+        // Handle page visibility changes
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden) {
+                observer.disconnect();
+            } else {
+                initializeAnimations();
+            }
+        });
+    </script>
+</body>
+
+</html>
